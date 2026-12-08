@@ -1,0 +1,8 @@
+CAMPUSFOUND — NO LOGIN / NO FIREBASE VERSION
+
+1. Extract the ZIP completely.
+2. Open index.html to run the site, or use start-local.bat / start-local.sh.
+3. For GitHub Pages, upload all extracted contents to the repository root.
+4. See GITHUB-PAGES-DEPLOYMENT.md for publishing steps.
+
+Important: data is stored only in the visitor's browser. It does not sync to other devices. Do not enter sensitive information.
